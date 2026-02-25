@@ -1,0 +1,51 @@
+{
+  "name": "sfkit",
+  "version": "0.1.0",
+  "description": "Playwright wrapper for reliable Salesforce UI testing — LWC + Aura aware",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint 'src/**/*.ts' 'examples/**/*.ts'",
+    "lint:fix": "eslint 'src/**/*.ts' 'examples/**/*.ts' --fix",
+    "format": "prettier --write 'src/**/*.ts' 'examples/**/*.ts'",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "salesforce",
+    "playwright",
+    "testing",
+    "lwc",
+    "aura",
+    "automation",
+    "e2e"
+  ],
+  "author": "IronManTheCoder",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/IronManTheCoder/sfkit"
+  },
+  "peerDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^25.3.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-prettier": "^9.0.0",
+    "eslint-plugin-prettier": "^5.0.0",
+    "jest": "^30.2.0",
+    "prettier": "^3.0.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.3.0"
+  }
+}
